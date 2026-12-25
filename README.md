@@ -2,6 +2,8 @@
 
 Catch Windows filename problems before a teammate tries to clone your project. A Linux contributor can commit a file named docs/AUX.md that Windows treats as a device. Run this check on Linux CI to flag it before merging.
 
+[![Checkout Guard flags two Windows device names in a sample Git index, assets/CON.svg and docs/AUX.md.](assets/preview-4k.png)](assets/preview-4k.png)
+
 ## Use
 
 Requires Git and Node.js 22 or 24. Copy guard.mjs into a repository and run from its root. No npm install, network requests or file changes.
