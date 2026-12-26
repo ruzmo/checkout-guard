@@ -25,6 +25,8 @@ Flags common reserved device names, invalid characters, trailing dots or spaces,
 
 ## Contribute
 
+[Start with the contributor guide](CONTRIBUTING.md) for setup and a safe way to test Windows filenames.
+
 Run node --test. Please report a minimal example filename, OS, Git version and expected result. Avoid sharing private repository paths. For a rule change, add a regression test. The included GitHub workflow runs tests and scans HEAD on Linux. To use it in another repository with just guard.mjs, remove the test step.
 
 ## License
