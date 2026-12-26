@@ -25,6 +25,8 @@ Flags common reserved device names, invalid characters, trailing dots or spaces,
 
 ## Contribute
 
+**Want to make your first contribution?** Help test [Windows device names](https://github.com/ruzmo/checkout-guard/issues/3), [document JSON output](https://github.com/ruzmo/checkout-guard/issues/2), or [add Windows CI](https://github.com/ruzmo/checkout-guard/issues/7). You can test filenames on any OS using strings in memory. [Browse open tasks](https://github.com/ruzmo/checkout-guard/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) and comment before starting so others can see what you're working on.
+
 [Start with the contributor guide](CONTRIBUTING.md) for setup and a safe way to test Windows filenames.
 
 Run node --test. Please report a minimal example filename, OS, Git version and expected result. Avoid sharing private repository paths. For a rule change, add a regression test. The included GitHub workflow runs tests and scans HEAD on Linux. To use it in another repository with just guard.mjs, remove the test step.
