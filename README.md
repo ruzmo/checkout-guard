@@ -11,7 +11,7 @@ Requires Git and Node.js 22 or 24. Copy guard.mjs into a repository and run from
     node guard.mjs
     node guard.mjs --head --json
 
-Default checks the Git index, including staged paths. Untracked files are skipped. Use --head to check the last commit. Exit codes are 0 for clean, 1 for warnings and 2 for scan errors.
+Default checks the Git index, including staged paths. Untracked files are skipped. Use --head to check the last commit. Exit codes are 0 for clean, 1 for warnings and 2 for scan errors. See [JSON output for automation](docs/json.md) for response examples and exit-code handling.
 
 Example warning for a hypothetical tracked file
 
