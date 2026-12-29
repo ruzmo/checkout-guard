@@ -19,6 +19,8 @@ Example warning for a hypothetical tracked file
 
 Rename the file on a system that can check it out, for example with git mv docs/AUX.md docs/auxiliary.md, then rerun the scan.
 
+For a case collision, follow [the safe repair walkthrough](docs/case-conflicts.md) to preserve both files.
+
 ## Coverage
 
 Flags common reserved device names, invalid characters, trailing dots or spaces, components over 255 UTF-16 units and case or Unicode collisions including parent directories. Lowercase and NFC comparison is approximate. Review warnings manually. Full checkout length, platform settings, symlink targets and submodule contents are outside scope. Git output must be UTF-8 and fit in 128 MiB.
